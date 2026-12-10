@@ -1,0 +1,17 @@
+# Private local data, secrets & uploaded handwritten images
+bcs_master.db
+bcs_master.db-journal
+bcs_master.db-wal
+written_submissions/
+
+# Logs & Python cache
+launcher_log.txt
+__pycache__/
+*.py[cod]
+*$py.class
+.write_test
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini

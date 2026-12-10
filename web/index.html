@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BCS &amp; PSC Master Agent — Offline Desktop Mentor</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-dark">
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-badge">BCS</div>
+        <div>
+          <h1>BCS Master Agent</h1>
+          <p>Autonomous Prep Mentor</p>
+        </div>
+      </div>
+
+      <div class="mode-box">
+        <label for="studentModeSelect">Student Schedule Mode</label>
+        <select id="studentModeSelect">
+          <option value="normal">Regular Week (৯০ মি./দিন)</option>
+          <option value="busy_ct">CT / Lab Week (৪৫ মি./দিন)</option>
+          <option value="exam_sprint">Semester Final (২০ মি./দিন)</option>
+        </select>
+        <p id="modeHint" class="mode-hint"></p>
+      </div>
+
+      <nav class="nav-list" id="navList">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon">🏠</span>
+          <span>Dashboard &amp; Brief</span>
+        </button>
+        <button class="nav-btn" data-view="agent">
+          <span class="nav-icon">🤖</span>
+          <span>AI Mentor &amp; Tracker</span>
+          <span class="nav-pill" id="agentActionBadge">0</span>
+        </button>
+        <button class="nav-btn" data-view="intel">
+          <span class="nav-icon">🌐</span>
+          <span>Online Sync &amp; Intel</span>
+          <span class="nav-pill info" id="intelUnreadBadge">0</span>
+        </button>
+        <button class="nav-btn" data-view="study">
+          <span class="nav-icon">📅</span>
+          <span>6-Day Study Engine</span>
+        </button>
+        <button class="nav-btn" data-view="syllabus">
+          <span class="nav-icon">📋</span>
+          <span>Full Syllabus (200+900)</span>
+        </button>
+        <button class="nav-btn" data-view="exam">
+          <span class="nav-icon">📝</span>
+          <span>Exam Center (-0.50)</span>
+        </button>
+        <button class="nav-btn" data-view="written">
+          <span class="nav-icon">✍️</span>
+          <span>Written Lab (900)</span>
+        </button>
+        <button class="nav-btn" data-view="mistakes">
+          <span class="nav-icon">🎯</span>
+          <span>Mistake Notebook</span>
+          <span class="nav-pill" id="mistakeCountBadge">0</span>
+        </button>
+        <button class="nav-btn" data-view="patterns">
+          <span class="nav-icon">🔍</span>
+          <span>Patterns &amp; Blueprint</span>
+        </button>
+        <button class="nav-btn" data-view="books">
+          <span class="nav-icon">📚</span>
+          <span>Book Hub (MP3/অগ্রদূত)</span>
+        </button>
+        <button class="nav-btn" data-view="tricks">
+          <span class="nav-icon">⚡</span>
+          <span>Tricks &amp; My Notes</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="themeToggleBtn" class="ghost-btn">☀️ Light / Dark Mode</button>
+        <div class="offline-pill">● Local Agent + Daily Online Sync</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <h2 id="viewTitle">Dashboard &amp; Agent Command Center</h2>
+          <p id="viewSubtitle">এজেন্ট আপনার প্রতিটি বিষয়ের অগ্রগতি, দুর্বলতা, রিমাইন্ডার এবং দৈনিক অনলাইন আপডেট পরিচালনা করছে।</p>
+        </div>
+        <div class="topbar-actions">
+          <div class="stat-chip">
+            <span class="chip-label">স্টাডি স্ট্রিক</span>
+            <strong id="topStreak">0 দিন</strong>
+          </div>
+          <div class="stat-chip">
+            <span class="chip-label">টপিক সম্পন্ন</span>
+            <strong id="topTopicsDone">0 / 0</strong>
+          </div>
+          <div class="stat-chip accent">
+            <span class="chip-label">প্রস্তুতি স্কোর</span>
+            <strong id="topPredictedScore">0 / 200</strong>
+          </div>
+          <button class="btn btn-secondary" onclick="triggerManualSync()" id="topSyncBtn">🔄 Sync Online</button>
+        </div>
+      </header>
+
+      <div id="contentRoot" class="content-root">
+        <!-- Dynamic views rendered here -->
+      </div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js"></script>
+</body>
+</html>
