@@ -21,10 +21,34 @@ Built with pure Python standard library, local SQLite persistence, bundled offli
 
 ## Credits
 
-| Role | Contributor |
-|---|---|
-| **Original Developer & Maker** | **[shaidur-71](https://github.com/shaidur-71)** — Created the core BCS & PSC Master Agent backend, SQLite engine, AI mentor analytics, RSS intel sync, 6-week micro-curriculum, MCQ bank, Written Lab, and desktop launchers. |
-| **UI/UX Redesign, Broadsheet Theme & Polish** | **[Washibro](https://github.com/Washibro)** — Redesigned the frontend into a Bangla broadsheet layout with bundled offline Bengali serif typography, custom open-book logo, interactive 3D bookshelf intro, score trend chart, global search modal, keyboard shortcuts, print mode, mobile/tablet responsiveness, custom CRUD edit/delete, `.gitignore` hardening, Python 3.9 compatibility, and macOS notification/launcher support. |
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/shaidur-71">
+        <img src="https://github.com/shaidur-71.png?size=160" width="96" height="96" alt="shaidur-71" />
+      </a>
+      <br />
+      <strong>shaidur-71</strong>
+      <br />
+      <sub>Original Developer &amp; Maker</sub>
+      <br /><br />
+      <sub>Created the core BCS &amp; PSC Master Agent backend, SQLite engine, AI mentor analytics, RSS intel sync, 6-week micro-curriculum, MCQ bank, Written Lab, and desktop launchers.</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/Washibro">
+        <img src="https://github.com/Washibro.png?size=160" width="96" height="96" alt="Washibro" />
+      </a>
+      <br />
+      <strong>Washibro</strong>
+      <br />
+      <sub>UI/UX Redesign, Broadsheet Theme &amp; Polish</sub>
+      <br /><br />
+      <sub>Redesigned the frontend into a Bangla broadsheet layout with bundled offline Bengali serif typography, custom open-book logo, interactive 3D bookshelf intro, score trend chart, global search modal, keyboard shortcuts, print mode, custom CRUD edit/delete, <code>.gitignore</code> hardening, Python 3.9 compatibility, and macOS notification/launcher support.</sub>
+    </td>
+  </tr>
+</table>
+</div>
 
 ---
 
