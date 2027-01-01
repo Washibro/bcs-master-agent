@@ -74,17 +74,9 @@ Inspired by classic Bangla broadsheet newspapers: utility top bar, custom open-b
 |---|---|
 | ![Exam center overview](docs/assets/exam-center.png) | ![Active daily exam with keyboard shortcuts](docs/assets/daily-exam.png) |
 
-| Written Lab (`900 Marks` + Photo Evaluator) | Tablet View (`768px`) |
-|---|---|
-| ![Written lab with photo upload and rubric](docs/assets/written-lab.png) | ![Tablet responsive dashboard](docs/assets/tablet-dashboard.png) |
+#### Written Lab (`900 Marks` + Photo Evaluator)
 
----
-
-### Mobile Responsive (`375×812`)
-
-| Symmetric Mobile Shelf (`2 + 1 + 2`) | Mobile Front Page & Drawer |
-|---|---|
-| ![Mobile bookshelf overlay](docs/assets/mobile-shelf.png) | ![Mobile dashboard view](docs/assets/mobile-dashboard.png) |
+![Written lab with photo upload and rubric](docs/assets/written-lab.png)
 
 ---
 
